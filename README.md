@@ -65,12 +65,12 @@ The intended users are data analysts, researchers, and enterprise workers who ne
 ### Query Routing Flow
 
 <!-- TODO: Replace with the exported flowchart image (query_routing_flow diagram) -->
-<img src="assets/Picture2.png" alt="Flowchart showing how a user query is routed through the intent router to three parallel paths: Pandas engine for structured data, FAISS RAG for unstructured data, and Llama Vision for images, before being merged through the Trust Layer into a final response" width="100%"/>
+<img src="assets/Picture2.png" alt="Flowchart showing how a user query is routed through the intent router to three parallel paths: Pandas engine for structured data, FAISS RAG for unstructured data, and Llama Vision for images, before being merged through the Trust Layer into a final response" width="80%"/>
 
 ### System Components
 
 <!-- TODO: Replace with the exported tech stack overview image -->
-<img src="assets/Picture1.png" alt="Tech stack overview showing Streamlit frontend, LLM engine, sandbox execution layer, FAISS vector store, Groq Cloud inference, and multimodal AI models (CLIP, Whisper, SentenceTransformers)" width="100%"/>
+<img src="assets/Picture1.png" alt="Tech stack overview showing Streamlit frontend, LLM engine, sandbox execution layer, FAISS vector store, Groq Cloud inference, and multimodal AI models (CLIP, Whisper, SentenceTransformers)" width="80%"/>
 
 
 ### Module Breakdown
