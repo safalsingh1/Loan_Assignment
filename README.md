@@ -17,21 +17,21 @@
 <table>
   <tr>
     <td align="center">
-      <img src="assets/Screenshot_2026-04-12_141710.png" alt="Explorer view showing interactive Revenue Over Time line chart with 50 rows loaded" width="420"/>
+      <img src="assets/Screenshot 2026-04-12 141710.png" alt="Explorer view showing interactive Revenue Over Time line chart with 50 rows loaded" width="420"/>
       <br/><sub><b>Explorer dashboard</b> — interactive chart explorer with auto-detected comparisons, distributions, and compositions</sub>
     </td>
     <td align="center">
-      <img src="assets/Screenshot_2026-04-12_141831.png" alt="Chat interface showing a comprehensive data summary query with auto-generated multi-metric bar chart" width="420"/>
+      <img src="assets/Screenshot 2026-04-12 141831.png" alt="Chat interface showing a comprehensive data summary query with auto-generated multi-metric bar chart" width="420"/>
       <br/><sub><b>Structured CSV querying</b> — natural language summary with auto-generated multi-metric chart</sub>
     </td>
   </tr>
   <tr>
     <td align="center">
-      <img src="assets/Screenshot_2026-04-12_142028.png" alt="AI correcting user's wrong assumption about revenue dropping, showing actual 8% increase with comparison chart" width="420"/>
+      <img src="assets/Screenshot 2026-04-12 142028.png" alt="AI correcting user's wrong assumption about revenue dropping, showing actual 8% increase with comparison chart" width="420"/>
       <br/><sub><b>Intelligent assumption correction</b> — AI detects and corrects a wrong premise, then proves it with a comparison chart</sub>
     </td>
     <td align="center">
-      <img src="assets/Screenshot_2026-04-12_142204.png" alt="PDF uploaded and RAG pipeline answering questions about the document contents" width="420"/>
+      <img src="assets/Screenshot 2026-04-12 142204.png" alt="PDF uploaded and RAG pipeline answering questions about the document contents" width="420"/>
       <br/><sub><b>Unstructured RAG (PDF)</b> — PDF indexed into FAISS in 5 chunks, queried instantly via natural language</sub>
     </td>
   </tr>
