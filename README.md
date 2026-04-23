@@ -3,14 +3,6 @@
 
 ---
 
-## 🎥 Demo Video
-
-<!-- TODO: Replace the line below with your actual video embed or GIF once recorded -->
-[![Watch the demo](https://placehold.co/860x480?text=Demo+Video+Thumbnail)](https://your-demo-video-link-here)
-
-> *Click the thumbnail above to watch a 90-second walkthrough of all three core use cases.*
-
----
 
 ## 📸 Screenshots
  
